@@ -84,12 +84,12 @@ Further investigation of audience targeting and user characteristics is recommen
 
 **Project Files**
 
-- `python-ab-testing-analysis\notebooks`
+- `notebooks`
     - `A-B Testing of Digital Advertising Campaigns.ipynb` - complete statistical analysis of the A/B test.
-- `python-ab-testing-analysis\dashboard`
+- `dashboard`
     - `A-B Testing of Digital Advertising Campaigns.pbix` - dashboard with A/B test findings.
     - `A-B Testing of Digital Advertising Campaigns.png` - screenshot of the dashboard.
-- `python-ab-testing-analysis\data`
+- `data`
     - `README.md` - dataset source, link, and description.
 - `README.md` - project overview, objectives, findings, and structure.
 - `requirements.txt` - list of Python libraries which have been used.
