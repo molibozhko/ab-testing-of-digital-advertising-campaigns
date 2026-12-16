@@ -1,13 +1,11 @@
-# README
+# A/B Testing of Digital Advertising Campaigns
 
-# **A/B Testing of Digital Advertising Campaigns**
-
-**Project Overview**
-
+### Project Overview
+---
 The objective of this project is to compare two digital advertising campaigns (Control and Test) to evaluate their performance in attracting potential customers, generating engagement, and driving conversions.
 
-**Dataset**
-
+### Dataset
+---
 The dataset contains daily aggregated data from two digital advertising campaigns: Control and Test (Treatment). It includes information on advertising spend, impressions, reach, website clicks, and subsequent user actions, such as searches, content views, add-to-cart events, and purchases.
 
 The dataset contains following columns:
@@ -30,10 +28,12 @@ The Control and Test campaign data are provided in two separate datasets:
 
 Each dataset contains 30 rows and 10 columns.
 
-**Data Source:** [https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv)
+### Data Source:
+---
+[https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv)
 
-**Tools & Technologies**
-
+### Tools & Technologies
+---
 - Python
 - Pandas
 - NumPy
@@ -41,8 +41,8 @@ Each dataset contains 30 rows and 10 columns.
 - Seaborn
 - Jupyter Notebook
 
-**Project Steps**
-
+### Project Steps
+---
 **1). Introduction**
 
 - Defining project goals.
@@ -70,20 +70,20 @@ A Z-test was used to compare the Control and Test groups and determine whether t
 
 This test is appropriate for comparing two independent groups with large sample sizes.
 
-**Dashboard**
-
+### Dashboard
+---
 The dashboard represent the A/B test findings.
 
-**Conclusion**
-
+### Conclusion
+---
 The changes improved the campaign’s ability to attract clicks but negatively affected subsequent conversion stages.
 
 Assumption: campaign attracted a broader but less relevant audience with lower purchase intent.
 
 Further investigation of audience targeting and user characteristics is recommended to identify the reasons for the decline in conversion efficiency.
 
-**Project Files**
-
+### Project Files
+---
 - `notebooks`
     - `A-B Testing of Digital Advertising Campaigns.ipynb` - complete statistical analysis of the A/B test.
 - `dashboard`
@@ -91,5 +91,5 @@ Further investigation of audience targeting and user characteristics is recommen
     - `A-B Testing of Digital Advertising Campaigns.png` - screenshot of the dashboard.
 - `data`
     - `README.md` - dataset source, link, and description.
-- `README.md` - project overview, objectives, findings, and structure.
+- `README.md` - project overview and repository structure.
 - `requirements.txt` - list of Python libraries which have been used.
