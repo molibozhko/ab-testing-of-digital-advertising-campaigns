@@ -1,19 +1,21 @@
-# README
+# Data Source
 
-# **Data Source**
 
-**Dataset Name:** A/B Testing DataSet
+### Dataset Name: A/B Testing DataSet
+---
 
-**Source:** [https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv)
+### Source:
+---
+[https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv](https://www.kaggle.com/datasets/amirmotefaker/ab-testing-dataset/data?select=test_group.csv)   
 
-**Dataset Description**
-
+### Dataset Description
+---
 The dataset contains daily aggregated data from two digital advertising campaigns: Control and Test (Treatment). It includes information on advertising spend, impressions, reach, website clicks, and subsequent user actions, such as searches, content views, add-to-cart events, and purchases.
 
 The dataset provides an opportunity to compare two digital advertising campaigns (Control and Test) and evaluate their performance in attracting potential customers, generating engagement, and driving conversions.
 
-**Data Structure**
-
+### Data Structure
+---
 - **Campaign Name:** Name of the advertising campaign (Control or Test).
 - **Date:** Date of the recorded data.
 - **Spend [USD]:** Amount spent on the campaign in US dollars.
@@ -32,8 +34,8 @@ The Control and Test  campaign data are provided in two separate datasets:
 
 Each dataset contains 30 rows and 10 columns.
 
-**Data Access**
-
+### Data Access
+---
 Download the original datasets from the source link provided above.
 
 The datasets are not included in this repository.
